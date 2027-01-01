@@ -12,7 +12,7 @@ from agent import get_agent
 from eval_dataset import EVAL_DATASET
 from keywords import count_keyword_hits
 from langchain_openai import ChatOpenAI
-from config import settings
+from llm import get_llm
 
 
 def judge_answer(llm: ChatOpenAI, question: str, answer: str) -> int:
@@ -45,11 +45,7 @@ def judge_answer(llm: ChatOpenAI, question: str, answer: str) -> int:
 
 def evaluate_answers() -> dict:
     agent = get_agent()
-    llm = ChatOpenAI(
-        api_key=settings.OPENAI_API_KEY,
-        model="gpt-4o-mini",
-        temperature=0
-    )
+    llm = get_llm()
     results = []
 
     for entry in EVAL_DATASET:

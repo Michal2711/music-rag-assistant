@@ -1,9 +1,8 @@
-from langchain_openai import ChatOpenAI
 from langchain_core.tools import tool
 from langgraph.prebuilt import create_react_agent
 from retriever import get_retriever, source_metadata_filter
 from tools import list_documents, summarize_document, compare_across_documents
-from config import settings
+from llm import get_llm
 
 @tool
 def search_documents(query: str, source_filter: str = None) -> str:
@@ -31,14 +30,8 @@ def search_documents(query: str, source_filter: str = None) -> str:
     return "\n\n---\n\n".join(results)
 
 def get_agent():
-    llm = ChatOpenAI(
-        api_key=settings.OPENAI_API_KEY,
-        model="gpt-4o-mini",
-        temperature=0
-    )
-
     agent = create_react_agent(
-        model=llm,
+        model=get_llm(),
         tools=[search_documents, list_documents, summarize_document, compare_across_documents],
         prompt=(
             "You are an expert AI research assistant specializing in music AI. "

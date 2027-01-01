@@ -10,5 +10,6 @@ class Settings(BaseSettings):
     CHUNK_SIZE: int = 500
     CHUNK_OVERLAP: int = 50
     EMBEDDING_MODEL: str = "openai"
+    LLM_MODEL: str = "gpt-6-luna"
 
 settings = Settings()

@@ -47,7 +47,7 @@ The application is deployed at:
 └───────────────────────┬─────────────────────────────┘
                         │
 ┌───────────────────────▼─────────────────────────────┐
-│          LangGraph ReAct Agent  (gpt-4o-mini)        │
+│          LangGraph ReAct Agent  (gpt-6-luna)         │
 │                                                      │
 │  Tools:                                              │
 │  · search_documents      — MMR retrieval + filter    │
@@ -342,7 +342,7 @@ The application includes a single-page chat interface served directly by FastAPI
 
 | Layer | Technology |
 |---|---|
-| LLM | OpenAI `gpt-4o-mini` |
+| LLM | OpenAI `gpt-6-luna` |
 | Embeddings | OpenAI `text-embedding-3-small` / `all-MiniLM-L6-v2` |
 | Agent framework | LangGraph (ReAct) |
 | RAG / retrieval | LangChain + ChromaDB (MMR, k=8) |

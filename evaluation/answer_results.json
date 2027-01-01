@@ -1,0 +1,43 @@
+{
+  "num_questions": 6,
+  "avg_keyword_coverage": 0.86,
+  "avg_llm_judge_score": 4.67,
+  "details": [
+    {
+      "question": "What generative models are implemented in the Symbotunes project? Use only the Symbotunes.pdf document.",
+      "answer_preview": "The Symbotunes project implements the following generative models for symbolic music:\n\n1. **Folk-RNN**: An LSTM-based model designed to generate traditional folk music in ABC notation, trained on a large collection of folk tunes.\n\n2. **MusicV AE**: Developed by Google’s Magenta team, this model uses a recurrent variational autoencoder (VAE) to generate and interpolate between musical sequences.\n\n3. **ABC GPT2**: This model utilizes the transformer architecture to generate ABC music samples.\n\nThese models are part of a unified hub that aims to address compatibility and reproducibility challenges in symbolic music generative models (Symbotunes.pdf).",
+      "keyword_coverage": 1.0,
+      "llm_judge_score": 5
+    },
+    {
+      "question": "What music datasets and formats does Symbotunes use for training its models? Use only the Symbotunes.pdf document.",
+      "answer_preview": "The Symbotunes project utilizes the following music datasets for training its models:\n\n1. **LAKH dataset**: This dataset contains popular songs in MIDI format.\n2. **Folk RNN dataset**: This dataset includes folk music in ABC format, which was retrieved for the Folk-RNN model.\n\nAdditionally, Symbotunes provides a set of useful data transforms compatible with these datasets, including a folk-RNN tokenizer specifically for the ABC format (Symbotunes.pdf).",
+      "keyword_coverage": 1.0,
+      "llm_judge_score": 4
+    },
+    {
+      "question": "What is the SONICS dataset and what problem does it solve?",
+      "answer_preview": "The SONICS dataset is a comprehensive collection of music data designed to facilitate research in the area of fake song detection. It includes a diverse range of music styles and both real and synthetic lyrics, which helps address the problem of music-lyrics diversity. The dataset consists of 48,090 real songs, dynamically queried from YouTube, totaling approximately 2,780 hours of audio. Each song has an average duration of 176 seconds, allowing for the exploration of long-context relationships in songs.\n\nOne of the unique features of the SONICS dataset is that it includes the text lyrics of the songs, which can aid in various research applications. The dataset is structured into training, validation, and test sets, ensuring that the validation and test sets contain unseen algorithms and singers to prevent data leakage. This structure allows for a comprehensive evaluation of models aimed at detecting fake songs (Source: SONICS.pdf).",
+      "keyword_coverage": 0.6,
+      "llm_judge_score": 5
+    },
+    {
+      "question": "What is the SpecTTTra model and how does it work?",
+      "answer_preview": "The SpecTTTra model is a novel architecture designed for efficient music analysis, particularly in the context of distinguishing AI-generated music. It combines both spectral and temporal features, represented mathematically as:\n\n\\[ Nψ = Nspectral + Ntemporal \\]\n\nThis means that the model integrates information from both the frequency (spectral) and time (temporal) domains, allowing it to effectively capture long-range temporal relationships in songs while significantly reducing computational costs.\n\n### Key Features of SpecTTTra:\n1. **Architecture**: The model utilizes a Vision Transformer (ViT) small configuration with:\n   - An embedding dimension of 384\n   - 6 attention heads\n   - 12 Transformer layers\n   - An MLP ratio of 2.67\n\n2. **Efficiency**: SpecTTTra has been shown to be 20% to 9% faster than existing models while using 67% to 74% less memory. This efficiency is crucial for real-time applications and large-scale music analysis.\n\n3. **Performance**: In benchmarks, SpecTTTra achieved a high performance score of 97%, demonstrating its effectiveness in tasks such as synthetic song detection. It has been validated through extensive experiments against both AI-based and human benchmarks.\n\n4. **Tokenization**: The model employs a Spectro-Temporal Tokenizer, which is essential for processing the input data in a way that retains both spectral and temporal information.\n\nOverall, SpecTTTra represents a significant advancement in the field of music AI, particularly in the detection and analysis of AI-generated music, while maintaining a focus on computational efficiency (Source: SONICS.pdf).",
+      "keyword_coverage": 0.8,
+      "llm_judge_score": 5
+    },
+    {
+      "question": "What evaluation metrics are used in the SONICS benchmark?",
+      "answer_preview": "The evaluation metrics used in the SONICS benchmark to assess the detectability of synthetic songs include:\n\n1. **F1 Score**: This metric combines precision and recall to provide a single score that reflects the balance between the two.\n2. **Sensitivity (True Positive Rate)**: This measures the proportion of actual positives that are correctly identified.\n3. **Specificity (True Negative Rate)**: This measures the proportion of actual negatives that are correctly identified.\n\nThese metrics help in understanding the difficulty humans face in detecting synthetic songs generated by various algorithms (SONICS.pdf).",
+      "keyword_coverage": 0.75,
+      "llm_judge_score": 4
+    },
+    {
+      "question": "What specific AI tools and pipeline were used to generate fake songs for the SONICS dataset? Mention the specific generation tools by name.",
+      "answer_preview": "The generation of fake songs for the SONICS dataset utilized several specific AI tools and models in its pipeline:\n\n1. **Lyrics Generation**: The lyrics features were extracted using a large language model (LLM) from real song lyrics, and fake lyrics were created through a second call to the LLM, specifically **GPT-4o**.\n\n2. **Style Extraction**: Style information was extracted from real songs using a multimodal generative model called **Gemini 1.5 Flash**.\n\n3. **Audio Generation**: The generated lyrics and styles were then used to create synthetic songs through audio-generative models from **Suno** and **Udio**.\n\nThis end-to-end pipeline effectively combined these tools to produce a diverse set of synthetic songs for the dataset (Source: SONICS.pdf).",
+      "keyword_coverage": 1.0,
+      "llm_judge_score": 5
+    }
+  ]
+}

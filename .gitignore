@@ -1,0 +1,33 @@
+# Virtual environments
+.RAG_music_venv/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Data / models
+*.pkl
+*.bin
+chroma_db/
+data/raw/
+
+# Environment
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+
+data/documents/*
+!data/documents/*.pdf

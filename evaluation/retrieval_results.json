@@ -1,0 +1,58 @@
+{
+  "k": 6,
+  "num_questions": 6,
+  "avg_keyword_precision": 0.81,
+  "source_hit_rate": 1.0,
+  "details": [
+    {
+      "question": "What generative models are implemented in the Symbotunes project? Use only the Symbotunes.pdf document.",
+      "keyword_precision": 1.0,
+      "source_hit": true,
+      "retrieved_sources": [
+        "SONICS.pdf",
+        "Symbotunes.pdf"
+      ]
+    },
+    {
+      "question": "What music datasets and formats does Symbotunes use for training its models? Use only the Symbotunes.pdf document.",
+      "keyword_precision": 1.0,
+      "source_hit": true,
+      "retrieved_sources": [
+        "SONICS.pdf",
+        "Symbotunes.pdf"
+      ]
+    },
+    {
+      "question": "What is the SONICS dataset and what problem does it solve?",
+      "keyword_precision": 1.0,
+      "source_hit": true,
+      "retrieved_sources": [
+        "SONICS.pdf"
+      ]
+    },
+    {
+      "question": "What is the SpecTTTra model and how does it work?",
+      "keyword_precision": 1.0,
+      "source_hit": true,
+      "retrieved_sources": [
+        "SONICS.pdf"
+      ]
+    },
+    {
+      "question": "What evaluation metrics are used in the SONICS benchmark?",
+      "keyword_precision": 0.25,
+      "source_hit": true,
+      "retrieved_sources": [
+        "SONICS.pdf"
+      ]
+    },
+    {
+      "question": "How were fake songs generated for the SONICS dataset?",
+      "keyword_precision": 0.6,
+      "source_hit": true,
+      "retrieved_sources": [
+        "SONICS.pdf"
+      ]
+    }
+  ]
+}
